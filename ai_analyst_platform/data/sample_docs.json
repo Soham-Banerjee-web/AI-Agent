@@ -1,0 +1,42 @@
+[
+  {
+    "id": "doc_001",
+    "text": "Q3 2024 revenue declined 12% quarter-over-quarter across all regions. The Americas saw the sharpest drop at 18%, driven by reduced enterprise software spending. APAC remained relatively stable with only a 3% decline.",
+    "metadata": {"source": "Q3_earnings_report.pdf", "date": "2024-10-15", "category": "financial"}
+  },
+  {
+    "id": "doc_002",
+    "text": "Customer churn rate increased from 4.2% to 6.8% in Q3. Exit surveys indicate that pricing competitiveness and feature gaps versus competitors were the top two reasons cited by churned customers.",
+    "metadata": {"source": "customer_success_report.pdf", "date": "2024-10-20", "category": "customer"}
+  },
+  {
+    "id": "doc_003",
+    "text": "Product roadmap priorities for 2025 include: (1) AI-assisted analytics dashboard, (2) real-time data integration layer, (3) enterprise SSO, and (4) mobile application. Engineering capacity is currently the primary constraint.",
+    "metadata": {"source": "product_roadmap_2025.pdf", "date": "2024-11-01", "category": "product"}
+  },
+  {
+    "id": "doc_004",
+    "text": "Competitor analysis reveals that three key rivals launched AI-native features in Q2 2024, gaining approximately 8% collective market share in mid-market segments where our product penetration was historically strong.",
+    "metadata": {"source": "competitive_intelligence.pdf", "date": "2024-09-30", "category": "competitive"}
+  },
+  {
+    "id": "doc_005",
+    "text": "Operating costs increased 9% year-over-year, primarily from infrastructure scaling and headcount additions in engineering. Gross margin contracted by 2.1 percentage points to 67.4% as a result.",
+    "metadata": {"source": "financial_analysis.xlsx", "date": "2024-10-15", "category": "financial"}
+  },
+  {
+    "id": "doc_006",
+    "text": "The sales pipeline for Q4 2024 shows 340 qualified opportunities totalling $42M in potential ARR. Historical conversion rates suggest a close rate of approximately 22%, implying $9.2M in new ARR if the pipeline holds.",
+    "metadata": {"source": "sales_pipeline_q4.csv", "date": "2024-10-25", "category": "sales"}
+  },
+  {
+    "id": "doc_007",
+    "text": "Employee NPS dropped from 42 to 31 in Q3, with the primary concerns being workload distribution, unclear career progression paths, and uncertainty around the company's strategic direction following the Q3 miss.",
+    "metadata": {"source": "hr_sentiment_survey.pdf", "date": "2024-10-10", "category": "hr"}
+  },
+  {
+    "id": "doc_008",
+    "text": "Machine learning models deployed in production include a churn prediction model (AUC 0.84), a revenue forecasting LSTM (MAPE 6.2%), and a product recommendation engine using collaborative filtering. All models are retrained monthly.",
+    "metadata": {"source": "ml_model_registry.md", "date": "2024-09-15", "category": "engineering"}
+  }
+]
